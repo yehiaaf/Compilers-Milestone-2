@@ -1,0 +1,36 @@
+/* several functions, parameters, nested calls and elseif chains */
+int square(int n)
+{
+return n * n;
+}
+
+float average(float a, float b, float c)
+{
+float total := a + b + c;
+return total / 3;
+}
+
+string label()
+{
+return "result = ";
+}
+
+int main()
+{
+int x := 4, y, z;
+read y;
+z := square(x) + square(y);
+write label();
+write z;
+write endl;
+if z > 100 then
+write "big";
+elseif z > 50 then
+write "medium";
+elseif z > 10 then
+write "small";
+else
+write "tiny";
+end
+return z;
+}

@@ -1,0 +1,14 @@
+/* deliberately broken program used to test error reporting */
+int main()
+{
+int x
+read x;
+y := ;
+if x > 0
+write x;
+end
+repeat
+x := x - 1
+until x = 0
+return 0
+}
